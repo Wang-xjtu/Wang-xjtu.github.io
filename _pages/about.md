@@ -25,24 +25,20 @@ Before that, I received my Ph.D. from the [College of Artificial Intelligence](h
 
 
 # 🔥 News
-- *2026.12*: &nbsp;🎉🎉 The [UniT training code](https://github.com/Wang-xjtu/UniT/blob/main/TRAINING.md) and [data preprocessing scripts](https://github.com/Wang-xjtu/UniT/blob/main/DATA_PREPARATION.md) are now available.
-- *2026.11*: &nbsp;🎉🎉 We released the [UniT inference code](https://github.com/Wang-xjtu/UniT), [pretrained weights](https://huggingface.co/Haotian-sx/UniT), and [UniT Long](https://github.com/Wang-xjtu/UniT/blob/main/LONG.md).
-- *2026.05*: &nbsp;🎉🎉 Our [UniT paper](https://arxiv.org/abs/2605.21131) is on arXiv!
+- *2026.05*: &nbsp;🎉🎉 Our paper UniT is now available on arXiv!
 - *2025.07*: &nbsp;🎉🎉 One paper is accepted in ICCV 2025!
 - *2024.12*: &nbsp;🎉🎉 One paper is accepted in T-PAMI!
 
 # 📝 Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/unit.png' alt="UniT reconstructions from video, stereo streams, and multiple views" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ArXiv 2026</div><img src='images/unit.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [UniT: Unified Geometry Learning with Group Causal Transformer](https://arxiv.org/abs/2605.21131)
 
-**H. Wang**, Y. Huang, Z. Kuang, H. Lu, X. Zheng, M. Yang, and G. Hua
+**H. Wang**, Y. Huang, Z. Kuang, H. Lu, X. Zheng. M. Yang, and G. Hua
 
-UniT reconstructs 3D scenes at metric scale from one or more RGB images, with optional depth maps and camera parameters. Its Group Causal Transformer can process long video streams online with a bounded KV cache or reconstruct multiple views jointly offline.
-
-[**Project Page**](https://omega-hkustgz.github.io/projects/unit/) · [**Code**](https://github.com/Wang-xjtu/UniT) · [**Weights**](https://huggingface.co/Haotian-sx/UniT) · [**Demo**](https://huggingface.co/spaces/EnceladusH/UniT)
+<strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong> UniT is a unified feed-forward model that reformulates a wide range of geometry perception capabilities into a single framework, covering diverse view configurations, modality combinations, metric-scale perception, and long-horizon scalability. It supports both online and offline inference over an arbitrary number of views, flexibly incorporates auxiliary modalities such as camera parameters and depth maps, recovers geometry in metric scale measured in meters, and maintains bounded complexity over long horizons in in-the-wild environments. [**Project Page**](https://omega-hkustgz.github.io/projects/unit/)
 </div>
 </div>
 
